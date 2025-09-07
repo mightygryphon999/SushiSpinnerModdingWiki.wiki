@@ -1,9 +1,10 @@
-Welcome to the **Sushi Spinner** Modding Wiki!
+## _**Welcome to the **Sushi Spinner** Modding Wiki!**_
 
 This is still a work in progress, and will be constantly updated.
 
+***
 
-_**This wiki is separated into multiple sections:**_
+### _**This wiki is separated into multiple sections:**_
 
 
 
@@ -18,6 +19,6 @@ _**This wiki is separated into multiple sections:**_
 5. Advanced Topics: This will go over special topics such as file structure, Asset Paths, and debugging your mods.
 
 
-
+***
 
 If you have any question you can contact me at _**studiostestudio@gmail.com**_
