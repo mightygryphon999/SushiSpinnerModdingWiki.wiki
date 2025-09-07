@@ -75,7 +75,7 @@ C# class:
 public List<CardTypeDataObject> cards;
 public List<IngrediantTypeDataObject> ingrediants;
 ```
-****
+
 JSON version:
 ```json
 {
