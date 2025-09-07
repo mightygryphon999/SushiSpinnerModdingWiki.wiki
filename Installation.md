@@ -15,7 +15,10 @@ Of it doesnt contain it, then you can create that folder.
 ***
 ### _**Installing the mod**_
 Mods are contained inside of multiple distinct folder: CardTypeData, Decks, and Settings.
-When you download an official mod that follows the standard mod setup then it will come with all of the files and folders that you need to include in the mods folder for it to work.
+> When you download an official mod that follows the standard mod setup then it will come with all of the files and folders that you need to include in the mods folder for it to work.
+
+***
+
 For the setup drag and drog the CardTypeData, Decks, and Settings folders from the unzipped mod folder and place them inside of your mods folder, if any of the folders already exist then take the files inside of the corresponding folder and move them into the mods folder, this includes if there are any assets folders in the mod pack, those will be moved as well.
 
 ***
