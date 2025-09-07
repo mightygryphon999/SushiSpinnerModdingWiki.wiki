@@ -1,3 +1,3 @@
 - [Home](Home)
-- Classes
+- Classes(_Classes)
   - [CardTypeDataObject](Classes-CardTypeDataObject)
