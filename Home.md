@@ -16,7 +16,7 @@ This is still a work in progress, and will be constantly updated.
 
 4. Examples: This will show a couple of examples for using the different classes and the file structures for them.
 
-5. Advanced Topics: This will go over special topics such as file structure, Asset Paths, and debugging your mods.
+5. Advanced Topics: This will go over special topics such as file structure, Asset Paths, debugging your mods, and structuring the mod for release.
 
 
 ***
