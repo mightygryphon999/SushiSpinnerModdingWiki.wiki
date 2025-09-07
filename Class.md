@@ -75,7 +75,7 @@ C# class:
 public List<CardTypeDataObject> cards;
 public List<IngrediantTypeDataObject> ingrediants;
 ```
-
+****
 JSON version:
 ```json
 {
@@ -88,6 +88,69 @@ JSON version:
 
 This is two lists of all of the diffrent cards you want to add to the game, the game will not add any cards that are not in these lists. So if you wanted to test only a specific card type with a deck you would only add that card to the lists.
 
-When you add the things to the Lists's make sure you include the entire class structure, and now a file path.
+When you add the things to the Lists's make sure you include the entire class structure, and not a file path.
 
 
+### _**CardData**_
+
+The CardData class takes after the CardTypeDataObejct class, it is for DeckPacks so you can refrence a card and its diffrent perks more easily.
+
+C# class:
+```csharp
+public int type;
+public bool golden;
+```
+
+JSON version:
+```json
+{
+  "type": 0,
+  "golden": false
+}
+```
+
+This class if not meant to be by itself, it is simply for when adding a deck pack for the game to more easily reference and display diffrent cards.
+
+### _**PerkData**_
+
+The PerkData class takes after the IngrediantTypeDataObject, as the PerkData class needs the ID for the ingrediant to which it effects.
+
+
+C# class:
+```csharp
+public string perkName;
+public Sprite icon;
+public string path;
+public PerkEffectType effectType;
+public int cardType;
+public int value;
+public bool golden;
+public bool anyType;
+```
+
+JSON version:
+```json
+{
+  "perkName": "Example Perk",
+  "icon": "leave empty",
+  "path": "path/to/perk",
+  "effectType": "",
+  "cardType": 0,
+  "value": 0,
+  "golden": false,
+  "anyType": false
+}
+```
+
+The perkName is a string defining its name.
+
+The path is the path to the perks icon in png format/
+
+For the effect type there are multiple diffrent types to choose from:
+1. Multiplication
+2. Addition
+3. Time
+
+each of these work off of the same values, for time the amount of Time you get or lose is the value, nothing else is neccesary to fill in, for Multiplication all are neccesary to fill in, golden is if the cards have to be golden or not, anyType is if you want this to effect any ingrediant or onyl a specific one, and CardType if the type of card ingrediant that it effects. The values are the same for Addition with the difference that the value is for addition instead of multiplication.
+
+This class will also not be used on its own, this is only used inside of List's for the deckPack class.
