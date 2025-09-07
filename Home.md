@@ -1,1 +1,1 @@
-Welcome to the Sushi Spinner Modding Wiki!
+Welcome to the **Sushi Spinner** Modding Wiki!
