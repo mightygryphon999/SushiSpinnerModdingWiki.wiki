@@ -41,6 +41,7 @@ The basic ingrediants are:
 4. Rainbow - 4
 5. NoRice - 5
 
+***
 
 ### _**IngrediantTypeDataObject**_
 
@@ -65,6 +66,7 @@ And this is the JSON version:
 
 The image path is the file path to the image, this also only has been tested for png's so far. And the ID is how cards and perks access the ingrediant for usage and assignment.
 
+***
 
 ### _**CardTypeData**_
 
@@ -90,6 +92,7 @@ This is two lists of all of the diffrent cards you want to add to the game, the 
 
 When you add the things to the Lists's make sure you include the entire class structure, and not a file path.
 
+***
 
 ### _**CardData**_
 
@@ -110,6 +113,8 @@ JSON version:
 ```
 
 This class if not meant to be by itself, it is simply for when adding a deck pack for the game to more easily reference and display diffrent cards.
+
+***
 
 ### _**PerkData**_
 
@@ -154,3 +159,51 @@ For the effect type there are multiple diffrent types to choose from:
 each of these work off of the same values, for time the amount of Time you get or lose is the value, nothing else is neccesary to fill in, for Multiplication all are neccesary to fill in, golden is if the cards have to be golden or not, anyType is if you want this to effect any ingrediant or onyl a specific one, and CardType if the type of card ingrediant that it effects. The values are the same for Addition with the difference that the value is for addition instead of multiplication.
 
 This class will also not be used on its own, this is only used inside of List's for the deckPack class.
+
+
+***
+
+
+### _**DeckData**_
+
+The DeckData class is made for creating and adding new decks to the game, unlike the cards and perks these decks dont have to be in a central list, all decks that are in the decks folder will be scanned and added to the game.
+
+C# class:
+```csharp
+public List<CardData> newCards;
+public List<int> amount;
+public int cost;
+public List<PerkData> newPerks;
+public string descriptionString;
+public Material background;
+public string backgroundPath;
+```
+
+JSON version:
+```json
+{
+  "newCards": [""],
+  "amount": [1],
+  "cost": 5,
+  "newPerks": [""],
+  "descriptionString": "Example description",
+  "background": "leave empty",
+  "backgroundPath": "path/to/background"
+}
+```
+
+The new cards slot list is filled with instances of the cardData class, these are added to the list and will be initialized into the game.
+
+Amount is how many of each card is in the deck.
+
+Cost is the cost of the deck in coins.
+
+New perks, this is were you put all of the new perks in, so if you are adding perks to the game then you place them in here.
+
+DecsriptionString is the popup description that appears when you hover over it.
+
+backgroundPath is the file path to the background texture, a png file.
+
+
+Decks you add will be added to the random decks that popup between quota rounds.
+
