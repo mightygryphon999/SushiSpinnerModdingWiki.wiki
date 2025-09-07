@@ -1,7 +1,7 @@
-_**Classes**_
-***
+## _**Classes**_
 
-___**CardTypeDataObject**___
+
+### ___**CardTypeDataObject**___
 
 CardTypeDataObjects add new card types to the game, this is a data object for setting the diffrent values for the card object.
 
@@ -42,7 +42,7 @@ The basic ingrediants are:
 5. NoRice - 5
 
 
-_**IngrediantTypeDataObject**_
+### _**IngrediantTypeDataObject**_
 
 This is for adding new ingrediants to the game and is were you assign there ID's and there images.
 
@@ -66,7 +66,7 @@ And this is the JSON version:
 The image path is the file path to the image, this also only has been tested for png's so far. And the ID is how cards and perks access the ingrediant for usage and assignment.
 
 
-_**CardTypeData**_
+### _**CardTypeData**_
 
 The CardTypeData is the database that you add all of the diffrent cards that you are adding to the game to, and it is what loads them into the game.
 
