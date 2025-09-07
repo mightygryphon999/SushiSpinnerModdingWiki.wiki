@@ -40,3 +40,54 @@ The basic ingrediants are:
 3. Yellow/Orange - 3
 4. Rainbow - 4
 5. NoRice - 5
+
+
+_**IngrediantTypeDataObject**_
+
+This is for adding new ingrediants to the game and is were you assign there ID's and there images.
+
+This is the C# class for it:
+
+```csharp
+public Sprite ingrediantImages;
+public string imagePath;
+public int ID;
+```
+
+And this is the JSON version:
+```json
+{
+  "ingrediantImages": "leave emtpy",
+  "imagePath": "path/to/image",
+  "ID": 1
+}
+```
+
+The image path is the file path to the image, this also only has been tested for png's so far. And the ID is how cards and perks access the ingrediant for usage and assignment.
+
+
+_**CardTypeData**_
+
+The CardTypeData is the database that you add all of the diffrent cards that you are adding to the game to, and it is what loads them into the game.
+
+C# class:
+```csharp
+public List<CardTypeDataObject> cards;
+public List<IngrediantTypeDataObject> ingrediants;
+```
+
+JSON version:
+```json
+{
+  "cards": [
+  ],
+  "ingrediants": [
+  ]
+}
+```
+
+This is two lists of all of the diffrent cards you want to add to the game, the game will not add any cards that are not in these lists. So if you wanted to test only a specific card type with a deck you would only add that card to the lists.
+
+When you add the things to the Lists's make sure you include the entire class structure, and now a file path.
+
+
