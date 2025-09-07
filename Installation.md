@@ -28,4 +28,7 @@ The setup for creators is the exact same, except when working on the folder I re
 
 ***
 Once you have followed all of these steps when the game boots up the mod will automatically boot up and load into the game, this will not change any save files present, these mods are specifically for changing the content of your game and cannot remove the games basic content.
-If you have any question you can contact me at studiostestudio@gmail.com
+
+***
+
+### **If you have any question you can contact me at studiostestudio@gmail.com**
