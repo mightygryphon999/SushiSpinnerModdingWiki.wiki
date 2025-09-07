@@ -20,4 +20,8 @@ For the setup drag and drog the CardTypeData, Decks, and Settings folders from t
 
 ***
 ### _**Setup for creators**_
-The setup for creators is the exact same, except when working on the folder I recommend adding a new assets folder for all of the images that you use in your mod, I also recommend adding a folder for notes on the changelog of the mod, more on that in the 
+The setup for creators is the exact same, except when working on the folder I recommend adding a new assets folder for all of the images that you use in your mod, I also recommend adding a folder for notes on the changelog of the mod, more on that in the advanced topics section.
+
+
+***
+Once you have followed all of these steps when the game boots up the mod will automatically boot up and load into the game, this will not change any save files present, these mods are specifically for changing the content of your game and cannot remove the games basic content.
