@@ -207,3 +207,23 @@ backgroundPath is the file path to the background texture, a png file.
 
 Decks you add will be added to the random decks that popup between quota rounds.
 
+
+### _**DeckSystemSettings**_
+
+The DeckSystemSettings is were you can change settings about the base deck, like what cards you start with and the amount.
+
+C# class:
+```csharp
+public List<CardData> startingCards;
+public List<int> startingCardsAmount;
+```
+
+JSON version:
+```json
+{
+  "startingCards": [""],
+  "startingCardsAmount": [1]
+}
+```
+
+The startingCards list is what cards you start with in your deck at the begenning of the game, and the startingCardsAmount is how many of each card type you start with.
