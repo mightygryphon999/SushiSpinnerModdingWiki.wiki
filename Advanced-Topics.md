@@ -17,3 +17,9 @@ Assets: This is not neccesary for the mod to run but it is recommended to includ
 ### _**Asset Paths**_
 
 When you are working with modding the most important part is the images, the Sushi Spinner mod loader for image paths works in a slightly peculier way, when you put your asset path in, the asset must be in the folder that the json file is in, the asset path that you put in is just the path to the file inside of the current folder, not the entire file path.
+
+
+***
+
+
+## _**The rest of this wiki is still under development**_
