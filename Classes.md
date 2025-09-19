@@ -177,6 +177,8 @@ public List<PerkData> newPerks;
 public string descriptionString;
 public Material background;
 public string backgroundPath;
+public Sprite logoSprite;
+public string logoPath;
 ```
 
 JSON version:
@@ -188,7 +190,8 @@ JSON version:
   "newPerks": [""],
   "descriptionString": "Example description",
   "background": "leave empty",
-  "backgroundPath": "path/to/background"
+  "backgroundPath": "path/to/background",
+  "logoPath": "path/to/background"
 }
 ```
 
