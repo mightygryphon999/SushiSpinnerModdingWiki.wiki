@@ -191,7 +191,7 @@ JSON version:
   "descriptionString": "Example description",
   "background": "leave empty",
   "backgroundPath": "path/to/background",
-  "logoPath": "path/to/background"
+  "logoPath": "path/to/logo"
 }
 ```
 
