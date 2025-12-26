@@ -229,4 +229,27 @@ JSON version:
 }
 ```
 
-The startingCards list is what cards you start with in your deck at the begenning of the game, and the startingCardsAmount is how many of each card type you start with.
+The startingCards list is what cards you start with in your deck at the beginning of the game, and the startingCardsAmount is how many of each card type you start with.
+
+
+### _**Cassette Tape**_
+
+This is were you can add your own cassette tapes to the game with a wav file and some basic name setuo
+
+C# class:
+```csharp
+public AudioClip audio;
+public string SongName;
+public string Author;
+public string Description;
+```
+
+JSON version:
+```json
+{
+  "audio": "AudioClipReference",
+  "SongName": "string",
+  "Author": "string",
+  "Description": "string"
+}
+```
