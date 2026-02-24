@@ -102,13 +102,15 @@ C# class:
 ```csharp
 public int type;
 public bool golden;
+public int perkMult;
 ```
 
 JSON version:
 ```json
 {
   "type": 0,
-  "golden": false
+  "golden": false,
+  "perkMult": 0
 }
 ```
 
